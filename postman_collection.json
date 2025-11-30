@@ -1,0 +1,76 @@
+{
+  "info": {
+    "name": "FuelRoute API Collection",
+    "_postman_id": "fuelroute-collection-001",
+    "description": "Simple Postman collection to test /api/route endpoint",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Route Test - New York to Washington",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/route/?start=New%20York%2C%20NY&end=Washington%2C%20DC",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "route",
+            ""
+          ],
+          "query": [
+            {
+              "key": "start",
+              "value": "New York, NY"
+            },
+            {
+              "key": "end",
+              "value": "Washington, DC"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Route Test - coords example",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/route/?start=40.7128,-74.0060&end=39.9526,-75.1652",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "route",
+            ""
+          ],
+          "query": [
+            {
+              "key": "start",
+              "value": "40.7128,-74.0060"
+            },
+            {
+              "key": "end",
+              "value": "39.9526,-75.1652"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
